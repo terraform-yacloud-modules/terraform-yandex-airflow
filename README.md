@@ -22,15 +22,11 @@ Terraform-модуль создаёт кластер [Yandex Managed Service for
 - дополнительные пакеты `pip` и `deb`, параметры `airflow_config`;
 - Lockbox Secrets Backend, доставку логов в Cloud Logging, группы безопасности и метки.
 
-## Требования
-
-- Terraform >= 1.3;
-- провайдер `yandex-cloud/yandex` >= 0.72.0;
-- сервисный аккаунт с правами на создание кластера Airflow и доступом к бакету с DAG-файлами;
-- подсети в зонах, где доступен сервис. В тестовом облаке рабочие зоны — `ru-central1-a`
-  и `ru-central1-d`.
-
 ## Примеры
+
+Сервисному аккаунту нужны права на создание кластера Airflow и доступ к бакету с
+DAG-файлами. Подсети должны находиться в зонах, где доступен сервис; в тестовом
+облаке рабочие зоны — `ru-central1-a` и `ru-central1-d`.
 
 В каталоге [`examples`](https://github.com/terraform-yacloud-modules/terraform-yandex-airflow/tree/main/examples)
 два примера:
