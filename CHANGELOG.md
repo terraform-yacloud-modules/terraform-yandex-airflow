@@ -1,3 +1,13 @@
+## v0.14.0 - 2026-11-29
+### Features
+- 839a15d feat: add Airflow/Python version pinning, triggerer, maintenance window and datacatalog options
+
+### Documentation
+- 5fefd72 docs: remove duplicated requirements section
+
+### Miscellaneous
+- f86b1ef Merge pull request [#16](https://github.com/terraform-yacloud-modules/terraform-yandex-airflow/pull/16) from terraform-yacloud-modules/feature/extend-cluster-configuration
+
 ## v0.13.0 - 2026-11-18
 ### Miscellaneous
 - 9493646 ci: run semver job only on push to main ([#15](https://github.com/terraform-yacloud-modules/terraform-yandex-airflow/pull/15))
